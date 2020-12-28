@@ -10,7 +10,7 @@ Hello and welcome to the Busque wiki!
 
 * [Sample State Shape](https://github.com/HiThereImCam/Busque/wiki/Sample-State)
 
-* [Schema](https://github.com/HiThereImCam/Busque/wiki/Schema)
+* [Schema](https://github.com/HiThereImCam/Busque/wiki/Database-Schema)
 
 * [Frontend Routes](https://github.com/HiThereImCam/Busque/wiki/Frontend-Routes)
 
