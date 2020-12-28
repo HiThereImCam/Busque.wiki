@@ -1,0 +1,1 @@
+Through Busque, performers can designate a public location as their venue. Once designating their location, fans of the performer will be notified that the performer will be at the designated location while other performers will be notified that they cannot use the same location until the current performer had left.
