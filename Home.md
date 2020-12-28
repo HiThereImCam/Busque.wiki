@@ -22,4 +22,4 @@ Hello and welcome to the Busque wiki!
 
 ## Group Members and Day to Day Schedule
 
-* [Members and Day to Day](https://github.com/HiThereImCam/Busque/wiki/Group-Members)
+* [Members and Day to Day](https://github.com/HiThereImCam/Busque/wiki/Group-Members-and-Day-to-Day)
