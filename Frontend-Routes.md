@@ -1,0 +1,16 @@
+* `/`
+  * `Home`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/profile`
+  * `UserShow`
+* `/venues/:id`
+  * `VenueShow`
+* `/venues/new`
+  * `VenueForm`
+* `/venues/:id/edit`
+  * `VenueForm`
+* `/coordinates/:lat,:lng`
+  * `UserLocation`
