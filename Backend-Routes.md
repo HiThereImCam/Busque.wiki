@@ -12,7 +12,7 @@
 * `POST /`
 
 * `GET /venues/:venue_id`
-
+* `PATCH /venues/:venue_id`
 
 
 ### `comments`
