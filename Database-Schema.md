@@ -30,7 +30,7 @@
   * string/required
 * Available (checked in?)
   * boolean/required
-    * default false
+    * default true
 * Comments
   * type Schema.Types.ObjectId
   * ref: 'Comments'
