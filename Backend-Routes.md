@@ -13,7 +13,7 @@
 
 * `GET /venues/:venue_id`
 
-* `GET /:id`
+
 
 ### `comments`
 
