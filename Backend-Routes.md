@@ -12,7 +12,8 @@
 * `POST /`
 
 * `GET /venues/:venue_id`
-* `PATCH /venues/:venue_id`
+* `PUT /venues/:venue_id`
+* `DELETE /venues/:venue_id`
 
 
 ### `comments`
